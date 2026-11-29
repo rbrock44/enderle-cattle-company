@@ -42,8 +42,11 @@ Screenshots:
 
 ## 🛠 Technologies
 
-- Framework: `Angular 19`
-- Testing: `Karma`
+- Framework: `Angular 22`
+- Language: `TypeScript 6`
+- Styles: `Tailwind CSS 4`
+- Testing: `Karma 6`
+- Runtime: `Node 24`
 - Deployment: `GitHub Pages`
 
 ---
