@@ -1,37 +1,36 @@
-# EnderleCattleCompany
+# Enderle Cattle Company
 
 > This project is to showcase the enderle cattle co - products, cattle, awards and  employees<br/>
-> [Live - Enderle Cattle Co Website](https://enderle-cattle-co.ryan-brock.com/)
+> [Live - Enderle Cattle Company](https://enderle-cattle-co.ryan-brock.com/)
 
-Screenshots:
 <!-- ![preview](/screenshots/main.png) -->
 
 ---
 
-## 📚 Table of Contents
+## Table of Contents
 
-- [What's My Purpose?](#-whats-my-purpose)
-- [How to Use](#-how-to-use)
-- [Technologies](#-technologies)
-- [Getting Started (Local Setup)](#-getting-started-local-setup)
+- [What's My Purpose?](#whats-my-purpose)
+- [How to Use](#how-to-use)
+- [Technologies](#technologies)
+- [Getting Started (Local Setup)](#getting-started-local-setup)
   - [Run Locally](#run-locally)
   - [Test](#test)
-  - [GitHub Hooks](#github-hooks)
+  - [GitHub Actions](#github-actions)
   - [Build](#build)
   - [Deploy](#deploy)
-- [How to Contribute](#-how-to-contribute)
+- [How to Contribute](#how-to-contribute)
 
 ---
 
-## 🧠 What's My Purpose?
+## What's My Purpose?
 
-This is a server side single-page angular frontend created to showcase enderle cattle co, specicially their products, cattle, awards and  employees. <br/>
+This is a client side single-page Angular frontend created to showcase enderle cattle co, specifically their products, cattle, awards and  employees. <br/>
 
 My niece (and family) win awards for showing cattle and I wanted a way for her to keep track and show everybody all of her (and family) accomplishments 
 
 ---
 
-## 🚦 How to Use
+## How to Use
 
 TODO
 
@@ -40,7 +39,7 @@ Screenshots:
 
 ---
 
-## 🛠 Technologies
+## Technologies
 
 - Framework: `Angular 22`
 - Language: `TypeScript 6`
@@ -51,12 +50,10 @@ Screenshots:
 
 ---
 
-## 🚀 Getting Started (Local Setup)
+## Getting Started (Local Setup)
 
-* Install [node](https://nodejs.org/en) - v20 is needed
-* Clone [repo](https://github.com/rbrock44/enderle-cattle-co)
-
----
+- Install [Node](https://nodejs.org/en) 24 (the version CI uses)
+- Clone the [repo](https://github.com/rbrock44/enderle-cattle-company)
 
 ### Run Locally
 
@@ -65,40 +62,37 @@ npm install
 npm start
 ```
 
----
+Opens at `http://localhost:4200`.
 
 ### Test
 
-- Unit
-    - `ng test` || `npm run test`
-- Integration
-    - `ng e2e` || `npm run e2e`
+```
+npm test
+```
 
----
+Unit tests run with Karma. CI does not run them yet.
 
-### Github Hooks
+### GitHub Actions
 
-- Build
-    - Trigger: On Push to Main
-    - Action(s): Builds application then kicks off gh page action to deploy build output
-
----
+- `deploy.yml`
+    - Trigger: push to `master`
+    - Steps: installs dependencies, builds with `npm run deploy`, adds the `CNAME`, publishes `dist/enderle-cattle-company/browser` to GitHub Pages
 
 ### Build
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+```
+npm run build
+```
 
----
+Output goes to `dist/enderle-cattle-company/`.
 
 ### Deploy
 
-Run `npm run prod` to build and deploy the project. Make sure to be on `master` and that it is up to date before running the command. It's really meant to be a CI/CD action
+Pushing to `master` deploys through GitHub Actions. `npm run prod` builds and publishes from your machine with `gh-pages`, but CI is the normal path.
 
 ---
 
-## 🤝 How to Contribute
+## How to Contribute
 
 Found a typo or a small, obvious fix? Open a PR directly.
 Want to change behavior or add something bigger? Open an issue first so we can talk it through before you put in the work.
-
----
